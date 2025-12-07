@@ -1,0 +1,113 @@
+/* ------------------------------ */
+/*   STYLE GLOBAL DU SITE         */
+/* ------------------------------ */
+
+body {
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f7f7f7;
+    color: #222;
+}
+
+/* ------------------------------ */
+/*   NAVIGATION                   */
+/* ------------------------------ */
+
+.navbar {
+    background-color: #003366; /* bleu foncé professionnel */
+    color: white;
+    padding: 12px 20px;
+}
+
+.navbar a {
+    color: white !important;
+    margin-right: 20px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.navbar a:hover {
+    color: #cce0ff !important;
+}
+
+/* ------------------------------ */
+/*   TITRES                       */
+/* ------------------------------ */
+
+h1, h2, h3 {
+    font-family: "Segoe UI Semibold", sans-serif;
+    color: #003366;
+}
+
+/* ------------------------------ */
+/*   CONTENU                      */
+/* ------------------------------ */
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+    background-color: white;
+}
+
+/* Paragraphes */
+p {
+    margin-bottom: 15px;
+}
+
+/* Listes */
+ul {
+    padding-left: 20px;
+}
+
+/* ------------------------------ */
+/*   TABLES                       */
+/* ------------------------------ */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+table th {
+    background: #003366;
+    color: white;
+    padding: 10px;
+}
+
+table td {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+}
+
+/* ------------------------------ */
+/*   BLOCS DE CODE R / PYTHON     */
+/* ------------------------------ */
+
+pre, code {
+    background-color: #efefef;
+    padding: 8px;
+    border-radius: 6px;
+    font-family: "Courier New", monospace;
+}
+
+pre {
+    overflow-x: auto;
+}
+
+/* ------------------------------ */
+/*   FOOTER                       */
+/* ------------------------------ */
+
+footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    background-color: #003366;
+    color: white;
+    font-size: 14px;
+}
